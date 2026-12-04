@@ -23,7 +23,7 @@ HOST = "www.themotorcoachstore.com"
 
 # Site-specific prices that must not be overwritten by the live original.
 PRICE_OVERRIDES = {
-    "2955": (57999, "$57,999"),  # 2014 Prevost Liberty H3 45
+    "2955": (57999, "$250,000"),  # 2014 Prevost Liberty H3 45
     "2953": (144444, "$144,444"),  # 2015 Tiffin Allegro Bus 45 LP
     "3039": (599999, "$599,999"),  # 2021 Prevost Marathon H3-45
     "2969": (222222, "$222,222"),  # 2021 Newmar Dutch Star 4369
